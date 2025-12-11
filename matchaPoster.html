@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Matcha Poster with Image</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS Styles */
+        :root {
+            --matcha-green-primary: #8AB47E; /* Lighter, contrasting matcha green */
+            --matcha-green-bg: #4F6D46;     /* Darker, "greenful" background */
+            --light-cream: #FDFDF7;         /* Very light background for the poster itself */
+            --dark-text: #2c3e50;           /* Dark color for readability */
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: var(--matcha-green-bg);
+            padding: 20px;
+        }
+
+        .poster {
+            width: 100%;
+            max-width: 400px;
+            background-color: var(--light-cream);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+            border: 8px solid var(--matcha-green-primary);
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--dark-text);
+            border-radius: 15px; 
+        }
+
+        header h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 3em;
+            font-weight: 400;
+            color: var(--matcha-green-primary);
+            margin-bottom: 0.1em;
+            letter-spacing: 1px;
+        }
+
+        .image-area {
+            margin: 20px 0 30px;
+        }
+
+        /* Styling for the image container to make it circular */
+        .matcha-image {
+            width: 180px; /* Adjust size as needed */
+            height: 180px;
+            border-radius: 50%; /* Makes the image circular */
+            overflow: hidden; /* Hides parts of the image that fall outside the circle */
+            margin: 0 auto;
+            border: 4px solid var(--matcha-green-primary);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .matcha-image img {
+            /* Ensures the image fills the circular container */
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Crops the image nicely to fit the container */
+            display: block;
+        }
+
+        main h2 {
+            font-size: 1.6em;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--dark-text);
+        }
+
+        .description {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            line-height: 1.5;
+            padding: 0 15px;
+        }
+
+        .key-benefits {
+            display: flex;
+            justify-content: space-around;
+            gap: 10px;
+            font-size: 0.9em;
+            font-weight: 700;
+            color: var(--matcha-green-bg);
+            padding: 12px 5px;
+            border-top: 2px solid var(--matcha-green-primary);
+            border-bottom: 2px solid var(--matcha-green-primary);
+            margin-bottom: 40px;
+        }
+
+        .key-benefits span {
+            white-space: nowrap;
+        }
+
+        .cta {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: var(--dark-text);
+            margin-bottom: 5px;
+        }
+
+        .website {
+            font-size: 1em;
+            color: var(--matcha-green-primary);
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <header>
+            <h1>Matcha Dreams</h1>
+        </header>
+        <div class="image-area">
+            <div class="matcha-image">
+                <img 
+                    src="./image.png" 
+                    alt="Iced Matcha Latte"
+                >
+            </div>
+        </div>
+        <main>
+            <h2>Sip Happily, Live Calmly</h2>
+            <p class="description">
+                It's whisked perfection! Enjoy the gentle lift and peaceful energy of our finest green powder.
+            </p>
+            <div class="key-benefits">
+                <span>**Happy Mood**</span> | <span>**Natural Glow**</span> | <span>**Clean Energy**</span>
+            </div>
+        </main>
+        <footer>
+            <p class="cta">Treat Yourself Today!</p>
+            <p class="website">matchalove.co</p>
+        </footer>
+    </div>
+</body>
+</html>
